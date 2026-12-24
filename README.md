@@ -36,6 +36,16 @@ Choose **Pin response**. After the next block, run it again to see which JSON fi
 
 To publish your own endpoint, select **Use in Builder** and review its access settings. Save the new private key and use **Test key** to send a request. The [developer dashboard](https://veylo.run/console) shows recent endpoint activity and key quotas. A private endpoint key only works for its own endpoint. Use a catalog key for the CLI example below.
 
+## Draft an endpoint in AI Builder
+
+Try [Network pulse](https://veylo.run/builder?mode=ai) with **Run example**. To generate your own draft, sign in, select Mainnet and enter a request like this one.
+
+> Return the current gas price and the last four blocks. Cache for one minute.
+
+Choose **Generate draft**. Check the field names, network, cache and any sample inputs. **Edit in Builder** opens a private draft and runs a live preview. Choose **Create private API** only when the response matches your app. Save the issued key and select **Test key**.
+
+Generation is a signed-in website feature with a shared allowance. Keep private data and credentials out of prompts. The resulting endpoint uses the same Veylo key and request limits as a manually built API. Calling it does not generate another draft.
+
 ## First live request
 
 Create a catalog key in [Developer API](https://veylo.run/developers) or restrict it to `/v1/mainnet/block`. Provide `VEYLO_API_KEY` through your server's secret store. For an interactive shell, enter it at a hidden prompt. Keep the key out of browser code, commits and screenshots.

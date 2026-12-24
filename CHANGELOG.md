@@ -1,5 +1,9 @@
 # Release notes
 
+## 2026-12-24 · AI Builder
+
+- [Draft a private chain endpoint](README.md#draft-an-endpoint-in-ai-builder) from a description, check the proposed sources and preview live data before publishing. The SDK and CLI remain at 2.0.0.
+
 ## 2026-12-24 · Developer quickstart
 
 - [Compare two live block responses](README.md#try-a-request-before-creating-a-key) in Playground and carry the request into Builder.
