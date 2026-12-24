@@ -73,6 +73,25 @@ data, meta = client.get("/v1/mainnet/block")
 print(data["chainId"], data["block"], meta["remaining"])
 ```
 
+## Token alerts
+
+Start with [a mainnet token](https://veylo.run/token?network=mainnet&value=0x5ff681b06d4d4b880faf32c870e266264adab06d) or run [alerts.mjs](alerts.mjs) from this repository. The first command prints links to the token report and supply monitor offline. The second also reads the token and its market using a catalog key with access to `/v1/token` and `/v1/market`.
+
+```sh
+node alerts.mjs
+node alerts.mjs 0x5ff681b06d4d4b880faf32c870e266264adab06d --live
+```
+
+| Goal | What to check in Veylo |
+| --- | --- |
+| Track price or liquidity | **Price +10%**, **Price −10%** and **Liquidity −20%** calculate fixed USD thresholds from a snapshot. Review the pool and edit the threshold if needed. |
+| Follow a deployer | Select **Add token to Watchlist** to track future finalized Pons v3 launches. A shared deployer can serve multiple creators. |
+| Check token supply | **Supply alert** opens the monitor with the contract already selected. |
+
+Opening a link only prepares a draft. Use **Test with recent data** in [Automation Builder](https://veylo.run/automations) to check the reading. The chart may use DEX Screener while the rule uses GeckoTerminal. After you sign in, review the settings and choose **Enable rule**. The first reading sets a baseline. A later crossing triggers the alert.
+
+The builder also has presets for all Pons v3 launches, every 1,000 blocks, three failed API checks and two consecutive responses slower than two seconds. The last two require an [API monitor](https://veylo.run/monitors).
+
 ## Deploy from the terminal
 
 Use a dedicated `deploy:read` key to inspect templates and preview [gas.json](gas.json). It returns the current gas price in gwei and a boolean for a threshold you can edit.
@@ -130,4 +149,4 @@ node --test sdk.test.mjs
 python3 -B -m unittest test_veylo
 ```
 
-Tests run offline with disposable fixtures. See the [release notes](CHANGELOG.md) for v2.0.0.
+Tests run offline with disposable fixtures. See the [changelog](CHANGELOG.md) for SDK releases and example updates.

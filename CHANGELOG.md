@@ -1,5 +1,11 @@
 # Release notes
 
+## 2026-12-24 · Token alerts example
+
+- Run [alerts.mjs](alerts.mjs) to open a mainnet token report and supply monitor. With `--live`, the example also prepares deployer and market rules from catalog reads.
+- [Review the alert workflow](README.md#token-alerts), including the five Automation Builder presets and the difference between a chart snapshot and the alert baseline.
+- Added offline tests for missing readings, mismatched pools and small USD values. The SDK and CLI remain at 2.0.0.
+
 ## 2.0.0
 
 - Use the CLI to preview and publish templates, inspect releases and roll back with an ETag.
