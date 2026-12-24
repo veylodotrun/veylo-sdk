@@ -1,0 +1,36 @@
+{
+  "name": "@veylo/chain",
+  "version": "2.0.0",
+  "private": true,
+  "description": "Veylo \u00b7 Robinhood Chain API client",
+  "type": "module",
+  "main": "./index.js",
+  "types": "./index.d.ts",
+  "exports": {
+    ".": {
+      "types": "./index.d.ts",
+      "default": "./index.js"
+    }
+  },
+  "engines": {
+    "node": ">=20"
+  },
+  "bin": {
+    "veylo": "./cli.js"
+  },
+  "files": [
+    "cli.js",
+    "index.js",
+    "routes.js",
+    "index.d.ts",
+    "README.md"
+  ],
+  "scripts": {
+    "test": "node --test sdk.test.mjs"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/veylodotrun/veylo-sdk.git"
+  },
+  "homepage": "https://veylo.run/developers"
+}

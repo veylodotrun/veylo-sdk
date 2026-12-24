@@ -1,0 +1,10 @@
+{
+  "name": "gas-pulse",
+  "network": "mainnet",
+  "templateId": "gas-tracker",
+  "publicLink": true,
+  "logic": {
+    "gwei": "$gasPriceGwei",
+    "belowTarget": ["lt", "$gasPriceGwei", 0.05]
+  }
+}
