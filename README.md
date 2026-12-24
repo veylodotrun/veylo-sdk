@@ -24,6 +24,18 @@ Peak 145108226  |  3326650 gas
 
 Run `node horizon.mjs --live` with a key scoped to `/v1/block` to fetch the peak block and compare the hash and gas total with the saved sample. This makes one read.
 
+## Try a request before creating a key
+
+Open [Playground](https://veylo.run/playground), choose **Edit URL or import cURL**, paste the command below and select **Load request**, then **Run**.
+
+```sh
+curl -fsS 'https://veylo.run/api/mainnet/v1/block'
+```
+
+Choose **Pin response**. After the next block, run it again to see which JSON fields changed. Saved collections stay in this browser. Playground accepts public Veylo catalog reads only. Leave out keys and headers.
+
+To publish your own endpoint, select **Use in Builder** and review its access settings. Save the new private key and use **Test key** to send a request. The [developer dashboard](https://veylo.run/console) shows recent endpoint activity and key quotas. A private endpoint key only works for its own endpoint. Use a catalog key for the CLI example below.
+
 ## First live request
 
 Create a catalog key in [Developer API](https://veylo.run/developers) or restrict it to `/v1/mainnet/block`. Provide `VEYLO_API_KEY` through your server's secret store. For an interactive shell, enter it at a hidden prompt. Keep the key out of browser code, commits and screenshots.

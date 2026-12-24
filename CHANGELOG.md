@@ -1,5 +1,10 @@
 # Release notes
 
+## 2026-12-24 · Developer quickstart
+
+- [Compare two live block responses](README.md#try-a-request-before-creating-a-key) in Playground and carry the request into Builder.
+- Check your first private request and key quotas in the [developer dashboard](https://veylo.run/console). SDK and CLI versions remain at 2.0.0.
+
 ## 2026-12-24 · Token alerts example
 
 - Run [alerts.mjs](alerts.mjs) to open a mainnet token report and supply monitor. With `--live`, the example also prepares deployer and market rules from catalog reads.
